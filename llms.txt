@@ -4,7 +4,7 @@
 
 ## Tools
 
-- [Generator Size Calculator](https://generator-size-calculator.vercel.app/): Add appliances (fridge, sump pump, window AC, space heater, lights) and get running watts, starting watts and size class. Presets for essentials, winter storm and summer heat.
+- [Generator Size Calculator](https://generator-size-calculator-one.vercel.app/): Add appliances (fridge, sump pump, window AC, space heater, lights) and get running watts, starting watts and size class. Presets for essentials, winter storm and summer heat.
 
 ## Notes
 
