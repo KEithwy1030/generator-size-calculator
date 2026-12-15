@@ -29,5 +29,5 @@ export default function middleware(request, event) {
 }
 
 export const config = {
-  matcher: ['/', '/index.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
+  matcher: ['/', '/index.html', '/what-size-generator-for-2000-sq-ft-house.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
 };
