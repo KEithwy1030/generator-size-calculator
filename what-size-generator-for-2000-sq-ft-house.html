@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Size Generator for a 2,000 Sq Ft House? Running &amp; Starting Watts</title>
+<meta name="description" content="A typical 2,000 sq ft house needs about 3,210–4,160 running watts with heating or cooling, so a generator rated 5,000–8,000 starting watts. Essentials only need about 1,170 running / 2,370 starting watts. Scenario table using Champion's published wattage chart.">
+<link rel="canonical" href="https://generator-size-calculator-one.vercel.app/what-size-generator-for-2000-sq-ft-house.html">
+<meta property="og:title" content="What Size Generator for a 2,000 Sq Ft House?">
+<meta property="og:description" content="Essentials only: about 1,170 running / 2,370 starting watts. With a space heater or window AC: 3,210–4,160 running watts and a 5,000–8,000 starting-watt generator.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://generator-size-calculator-one.vercel.app/what-size-generator-for-2000-sq-ft-house.html">
+<meta property="og:image" content="https://generator-size-calculator-one.vercel.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What size generator do I need for a 2,000 sq ft house?","acceptedAnswer":{"@type":"Answer","text":"For plug-in loads, essentials only (fridge, 10 LED bulbs, router, two chargers, TV) need about 1,170 running and 2,370 starting watts. Adding a space heater or a 10,000 BTU window AC, a freezer and a sump pump brings a typical 2,000 sq ft house to about 3,210–4,160 running watts, which calls for a generator rated 5,000–8,000 starting watts."}},{"@type":"Question","name":"Can a 5,000 W generator run a 2,000 sq ft house?","acceptedAnswer":{"@type":"Answer","text":"It covers essentials plus a 1/2 HP sump pump (about 1,820 running / 3,970 starting watts), but not the summer or winter scenarios in the table (5,610 and 6,310 starting watts) once a window AC or space heater is added."}}]}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQQ09ELVX7"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-EQQ09ELVX7');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#101a2c;--panel:#1b2942;--amber:#f5a623;--amber-d:#d98a0b;--paper:#fdf6e9;--ink:#1c2433;--muted:#5b6577;--line:#e6dcc4;--alert:#c0392b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+h1,h2,h3,.wordmark{font-family:"Fraunces",Georgia,serif}
+a{color:#9a6206}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+header.top{background:radial-gradient(900px 420px at 78% -60px,rgba(245,166,35,.34),transparent 60%),var(--night);color:#f3ead6}
+.brand{display:flex;align-items:center;gap:12px;padding:22px 0 0;text-decoration:none}
+.wordmark{font-size:25px;font-weight:700;letter-spacing:-.4px;color:#fdf6e9}
+.wordmark span{color:var(--amber)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding:34px 0 46px;align-items:center}
+.hero h1{font-size:clamp(32px,4.6vw,50px);line-height:1.08;margin:0 0 14px}
+.hero p{font-size:18px;color:#d8cfb8;margin:0;max-width:580px}
+.hero p b{color:#fff}
+.crumb{font-size:14px;color:#9fb0cc;margin:0 0 10px}
+.crumb a{color:var(--amber)}
+.dial{background:var(--panel);border:1px solid #2c3d5e;border-radius:18px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.dial .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9fb0cc}
+.dial .big{font-size:44px;font-weight:700;color:var(--amber);line-height:1.05}
+.dial .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed #2c3d5e}
+.dial .row:last-of-type{border-bottom:0}
+.dial .val{font-size:20px;font-weight:600;color:#fdf6e9;text-align:right}
+.loadbar{height:12px;background:#0b1220;border-radius:99px;overflow:hidden;margin:14px 0 6px}
+.loadbar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber-d),var(--amber));border-radius:99px;transition:width .35s}
+.dial .note{font-size:13px;color:#9fb0cc}
+.alert{background:var(--alert);color:#fff}
+.alert .wrap{padding:12px 20px;font-size:15px}
+main{padding:36px 0 10px}
+.presets{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;align-items:center}
+.presets .lbl{font-weight:600;margin-right:2px}
+.preset{border:2px solid var(--ink);background:#fff;border-radius:99px;padding:8px 16px;font-size:15px;cursor:pointer;font-weight:600}
+.preset:hover,.preset.on{background:var(--amber);border-color:var(--amber-d)}
+section.prose{max-width:920px}
+section.prose h2{font-size:30px;margin:44px 0 10px}
+section.prose p,section.prose li{font-size:17px;color:#333d4f}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid #f0e7d2;font-size:15.5px;vertical-align:top}
+th{background:var(--night);color:#fdf6e9;font-family:"Fraunces",Georgia,serif}
+tr:last-child td{border-bottom:0}
+td.num{white-space:nowrap;font-weight:600}
+.faq h3{font-size:20px;margin:26px 0 6px}
+.cta{display:inline-block;background:var(--amber);border:2px solid var(--amber-d);color:var(--ink);font-weight:700;border-radius:99px;padding:10px 20px;text-decoration:none;margin:8px 0}
+footer{background:var(--night);color:#c9d2e4;margin-top:56px}
+footer .wrap{padding:30px 20px 40px}
+footer a{color:var(--amber)}
+.sister{margin:14px 0;line-height:2}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#f5a623"/><path d="M36 6 L16 38 h13 L26 58 L48 26 H34 Z" fill="#101a2c"/></svg>
+      <span class="wordmark">Generator<span>Size</span> Calculator</span>
+    </a>
+    <div class="hero">
+      <div>
+        <p class="crumb"><a href="/">Generator Size Calculator</a> › 2,000 sq ft house</p>
+        <h1>What size generator for a 2,000 sq ft house?</h1>
+        <p>For a typical 2,000 sq ft house, plan on about <b>3,210–4,160 running watts</b> and a generator rated <b>5,000–8,000 starting watts</b> if you want a space heater or a 10,000 BTU window AC running alongside the fridge, freezer, lights and screens through an outage; essentials only — fridge, lights, router, charging and a TV — need about <b>1,170 running / 2,370 starting watts</b>. The table below shows exactly which appliances make up each number.</p>
+      </div>
+      <div class="dial" aria-live="polite">
+        <div class="lbl" id="dialScenario">Winter storm scenario — you need at least</div>
+        <div class="big mono"><span id="needStart">6,310</span> W</div>
+        <div class="lbl">starting (peak) watts</div>
+        <div class="loadbar"><i id="loadFill" style="width:79%"></i></div>
+        <div class="row"><span class="lbl">Running watts</span><span class="val mono" id="needRun">4,160 W</span></div>
+        <div class="row"><span class="lbl">Size class</span><span class="val" id="needClass">Large portable</span></div>
+        <p class="note">Totals use the top of each published wattage range, so the estimate errs on the safe side. Tap a scenario below to change the dial.</p>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="alert"><div class="wrap"><b>Carbon monoxide kills.</b> Never run a portable generator indoors or in a garage, even with doors and windows open. Run it outside only, at least 20 feet from the home, exhaust facing away. (U.S. Consumer Product Safety Commission)</div></div>
+
+<main class="wrap">
+  <div class="presets">
+    <span class="lbl">See a scenario on the dial:</span>
+    <button class="preset" data-scenario="essentials">Essentials only</button>
+    <button class="preset" data-scenario="sump">Essentials + sump pump</button>
+    <button class="preset" data-scenario="summer">Summer heat</button>
+    <button class="preset on" data-scenario="winter">Winter storm</button>
+  </div>
+
+  <section class="prose">
+    <h2>2,000 sq ft house: generator size by scenario</h2>
+    <p>Square footage does not draw watts — appliances do. What a 2,000 sq ft house changes is how much of everything there is: more rooms to light, often a second fridge or a freezer, a basement sump pump, and a bigger window AC to cool the main living space. These four combinations cover how most houses this size actually ride out an outage. Running and starting watts per appliance come from Champion Power Equipment's published wattage chart, using the top of each range, the same figures as the <a href="/">generator size calculator</a>.</p>
+    <div class="tablewrap">
+    <table>
+      <tr><th>Scenario</th><th>Appliances running at once</th><th>Running watts</th><th>Starting watts needed</th><th>Recommended generator class</th></tr>
+      <tr>
+        <td><b>Essentials only</b></td>
+        <td>Refrigerator, 10 LED bulbs, internet modem and router, 2 phone/laptop chargers, TV</td>
+        <td class="num mono">1,170 W</td>
+        <td class="num mono">2,370 W</td>
+        <td>Small portable / inverter (up to 2,500 W)</td>
+      </tr>
+      <tr>
+        <td><b>Essentials + sump pump</b></td>
+        <td>Refrigerator, 1/2 HP sump pump, 10 LED bulbs, internet modem and router, 2 phone/laptop chargers</td>
+        <td class="num mono">1,820 W</td>
+        <td class="num mono">3,970 W</td>
+        <td>Mid-size portable (2,500–5,000 W)</td>
+      </tr>
+      <tr>
+        <td><b>Summer heat</b></td>
+        <td>Refrigerator, freezer, 10,000 BTU window AC, 2 window/box fans, 6 LED bulbs, internet modem and router, 2 phone/laptop chargers, TV</td>
+        <td class="num mono">3,210 W</td>
+        <td class="num mono">5,610 W</td>
+        <td>Large portable (5,000–8,000 W)</td>
+      </tr>
+      <tr>
+        <td><b>Winter storm</b></td>
+        <td>Refrigerator, freezer, 1/2 HP sump pump, space heater, 6 LED bulbs, internet modem and router, 2 phone/laptop chargers, TV</td>
+        <td class="num mono">4,160 W</td>
+        <td class="num mono">6,310 W</td>
+        <td>Large portable (5,000–8,000 W)</td>
+      </tr>
+    </table>
+    </div>
+    <p>Starting watts are the running total plus the single highest motor start in the combination — the fridge's 1,200 W in the essentials row, the sump pump's 2,150 W where one is present, the window AC's 2,400 W in summer. Only the biggest start counts, because motors seldom all start in the same instant. That is the sizing method generator makers publish, and it is why the space heater, heavy as it is at 1,500 running watts, adds nothing extra to start: it has no motor.</p>
+
+    <h2>What this does not cover</h2>
+    <p>These are plug-in appliances on extension cords. A 2,000 sq ft house also has wired-in loads — central air, an electric water heater, a dryer, a range, a furnace fan, a well pump — and none of them are sized here. Running those takes a transfer switch and an electrician, and it is the point where a portable stops being the answer and a standby unit enters the conversation. If your plan is "the whole house, as if nothing happened," this page's 5,000–8,000 W class is not that plan; if your plan is "food stays cold, basement stays dry, one room stays warm or cool, phones and router stay alive," it is.</p>
+    <p>Two adjustments worth making before you buy. On propane a generator produces about 10% less wattage than on gasoline, so divide by 0.9: the winter scenario's 6,310 starting watts become about 7,011 W of gasoline rating to shop for, and summer's 5,610 become about 6,233 W — still inside the large portable class, but no longer near its floor. And if your fridge is old or oversized, check its nameplate: real appliances vary with size, age and brand, and the nameplate always beats any chart, including this one.</p>
+    <p><a class="cta" href="/">Add up your own appliances →</a></p>
+
+    <div class="faq">
+      <h2>Questions</h2>
+      <h3>Can a 5,000 W generator run a 2,000 sq ft house?</h3>
+      <p>It runs the essentials and the sump pump — that combination needs about 1,820 running and 3,970 starting watts. It does not cover the summer or winter rows above (5,610 and 6,310 starting watts), so with a 5,000 W unit you choose: the window AC or the space heater stays off, or the freezer gets unplugged while it runs. Dropping one big load is often what brings a house back a size class.</p>
+      <h3>Is a 2,000 W inverter generator enough?</h3>
+      <p>Not quite, at the top of the published ranges: essentials alone need about 2,370 starting watts, because the fridge wants 1,200 W for the second it kicks in. A 2,000 W unit may still start a smaller or newer fridge — nameplate numbers decide — but on chart figures it is undersized for this house even before a pump or heater joins in.</p>
+      <h3>Does a bigger house need a bigger generator?</h3>
+      <p>Only through its appliances. Lights are nearly free — an LED bulb is 8–15 W — so ten more rooms of lighting barely move the total. What moves it is a second fridge or freezer, a sump pump, and the size of the window AC or space heater you run. Two houses with the same floor area can land a full size class apart.</p>
+      <h3>Can I run the generator in the garage?</h3>
+      <p>No. The U.S. Consumer Product Safety Commission says never to use a portable generator inside a home or garage, even with the doors and windows open. Outside only, at least 20 feet from the home, exhaust facing away.</p>
+    </div>
+
+    <h2>Sources</h2>
+    <ul>
+      <li>Champion Power Equipment, generator wattage chart and sizing guide (running/starting ranges, sizing method, propane derating): <a href="https://www.championpowerequipment.com" rel="noopener">championpowerequipment.com</a></li>
+      <li>U.S. Consumer Product Safety Commission, carbon monoxide guidance for portable generators: <a href="https://www.cpsc.gov" rel="noopener">cpsc.gov</a></li>
+      <li>U.S. Department of Energy, Energy Saver guidance on estimating appliance wattage from nameplates: <a href="https://www.energy.gov" rel="noopener">energy.gov</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="wordmark" style="font-size:20px">Generator<span>Size</span> Calculator</div>
+    <p>Free estimate for plug-in appliances. Not wiring or transfer-switch advice; connecting a generator to home wiring is an electrician's job.</p>
+    <p class="sister">More free tools:
+      <a href="https://gravel-calculator-ebon.vercel.app/">Gravel Calculator</a> ·
+      <a href="https://concrete-calculator-eta.vercel.app/">Concrete Calculator</a> ·
+      <a href="https://etsy-fee-calculator-two.vercel.app/">Etsy Fee Calculator</a> ·
+      <a href="https://whatnot-fee-calculator-one.vercel.app/">Whatnot Fee Calculator</a> ·
+      <a href="https://stripe-fee-calculator.vercel.app/">Stripe Fee Calculator</a> ·
+      <a href="https://youtube-monetization-checker-jet.vercel.app/">YouTube Monetization Checker</a> ·
+      <a href="https://llms-txt-generator-bice.vercel.app/">llms.txt Generator</a>
+    </p>
+    <p><a href="/">Calculator</a> · <a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></p>
+  </div>
+</footer>
+
+<script>
+// Scenario totals: top of each Champion published range, running total +
+// single highest motor start — same method and figures as the home page.
+var SCENARIOS = {
+  essentials: {label: 'Essentials only scenario — you need at least', run: 1170, start: 2370, cls: 'Small portable / inverter', cap: 2500},
+  sump: {label: 'Essentials + sump pump scenario — you need at least', run: 1820, start: 3970, cls: 'Mid-size portable', cap: 5000},
+  summer: {label: 'Summer heat scenario — you need at least', run: 3210, start: 5610, cls: 'Large portable', cap: 8000},
+  winter: {label: 'Winter storm scenario — you need at least', run: 4160, start: 6310, cls: 'Large portable', cap: 8000}
+};
+document.querySelectorAll('.preset').forEach(function(b){
+  b.addEventListener('click', function(){
+    var s = SCENARIOS[b.dataset.scenario];
+    if (!s) return;
+    document.querySelectorAll('.preset').forEach(function(p){ p.classList.remove('on'); });
+    b.classList.add('on');
+    document.getElementById('dialScenario').textContent = s.label;
+    document.getElementById('needStart').textContent = s.start.toLocaleString();
+    document.getElementById('needRun').textContent = s.run.toLocaleString() + ' W';
+    document.getElementById('needClass').textContent = s.cls;
+    document.getElementById('loadFill').style.width = Math.min(100, Math.round(s.start / s.cap * 100)) + '%';
+    if (typeof gtag === 'function') gtag('event', 'calculate', {running_watts: s.run, starting_watts: s.start, size_class: s.cls, scenario: b.dataset.scenario});
+  });
+});
+document.querySelectorAll('a[href^="http"]').forEach(function(a){
+  a.addEventListener('click', function(){
+    if (typeof gtag === 'function') gtag('event', 'outbound_click', {link_url: a.href});
+  });
+});
+</script>
+</body>
+</html>
