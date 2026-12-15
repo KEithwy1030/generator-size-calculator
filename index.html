@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generator Size Calculator — What Size Generator Do I Need?</title>
+<meta name="description" content="Free generator size calculator: pick your appliances to get running watts, starting watts and the generator size class you need. Wattages from Champion Power Equipment's published chart.">
+<link rel="canonical" href="https://generator-size-calculator.vercel.app/">
+<meta property="og:title" content="Generator Size Calculator — What Size Generator Do I Need?">
+<meta property="og:description" content="Pick your appliances, get running watts, starting watts and the right generator size. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://generator-size-calculator.vercel.app/">
+<meta property="og:image" content="https://generator-size-calculator.vercel.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Generator Size Calculator","url":"https://generator-size-calculator.vercel.app/","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate running watts, starting watts and the generator size class for your home appliances."}
+</script>
+<!-- GA4: replace G-XXXXXXXXXX with the real measurement ID when the stream is created -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXXXXX');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#101a2c;--panel:#1b2942;--amber:#f5a623;--amber-d:#d98a0b;--paper:#fdf6e9;--ink:#1c2433;--muted:#5b6577;--line:#e6dcc4;--alert:#c0392b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+h1,h2,h3,.wordmark{font-family:"Fraunces",Georgia,serif}
+a{color:#9a6206}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+header.top{background:radial-gradient(900px 420px at 78% -60px,rgba(245,166,35,.34),transparent 60%),var(--night);color:#f3ead6}
+.brand{display:flex;align-items:center;gap:12px;padding:22px 0 0}
+.wordmark{font-size:25px;font-weight:700;letter-spacing:-.4px;color:#fdf6e9}
+.wordmark span{color:var(--amber)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding:34px 0 46px;align-items:center}
+.hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.08;margin:0 0 14px}
+.hero p{font-size:18px;color:#d8cfb8;margin:0;max-width:560px}
+.hero p b{color:#fff}
+.dial{background:var(--panel);border:1px solid #2c3d5e;border-radius:18px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.dial .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9fb0cc}
+.dial .big{font-size:44px;font-weight:700;color:var(--amber);line-height:1.05}
+.dial .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed #2c3d5e}
+.dial .row:last-of-type{border-bottom:0}
+.dial .val{font-size:20px;font-weight:600;color:#fdf6e9}
+.loadbar{height:12px;background:#0b1220;border-radius:99px;overflow:hidden;margin:14px 0 6px}
+.loadbar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber-d),var(--amber));border-radius:99px;transition:width .35s}
+.dial .note{font-size:13px;color:#9fb0cc}
+.alert{background:var(--alert);color:#fff}
+.alert .wrap{padding:12px 20px;font-size:15px}
+.alert b{letter-spacing:.02em}
+main{padding:36px 0 10px}
+.presets{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;align-items:center}
+.presets .lbl{font-weight:600;margin-right:2px}
+.preset{border:2px solid var(--ink);background:#fff;border-radius:99px;padding:8px 16px;font-size:15px;cursor:pointer;font-weight:600}
+.preset:hover,.preset.on{background:var(--amber);border-color:var(--amber-d)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px 22px 18px;box-shadow:0 8px 24px rgba(28,36,51,.06)}
+.group h3{margin:22px 0 6px;font-size:19px}
+.item{display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #f0e7d2}
+.item:last-child{border-bottom:0}
+.item .name{flex:1;font-weight:600}
+.item .watts{color:var(--muted);font-size:14px;white-space:nowrap}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);font-size:18px;cursor:pointer;line-height:1}
+.stepper button:hover{background:var(--amber)}
+.stepper .qty{min-width:26px;text-align:center;font-weight:700;font-size:17px}
+.custom{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:16px}
+.custom label{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px}
+.custom input{width:150px;padding:9px 10px;border:1.5px solid var(--line);border-radius:10px;font-size:16px}
+section.prose{max-width:820px}
+section.prose h2{font-size:30px;margin:44px 0 10px}
+section.prose p,section.prose li{font-size:17px;color:#333d4f}
+table{border-collapse:collapse;width:100%;margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid #f0e7d2;font-size:15.5px}
+th{background:var(--night);color:#fdf6e9;font-family:"Fraunces",Georgia,serif}
+tr:last-child td{border-bottom:0}
+.faq h3{font-size:20px;margin:26px 0 6px}
+footer{background:var(--night);color:#c9d2e4;margin-top:56px}
+footer .wrap{padding:30px 20px 40px}
+footer a{color:var(--amber)}
+.sister{margin:14px 0;line-height:2}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.item .watts{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#f5a623"/><path d="M36 6 L16 38 h13 L26 58 L48 26 H34 Z" fill="#101a2c"/></svg>
+      <div class="wordmark">Generator<span>Size</span> Calculator</div>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>What size generator do I need?</h1>
+        <p>Most homes keeping the fridge, lights, router and a sump pump running through an outage need a generator rated about <b>3,500–5,000 starting watts</b>. Pick what you want to run below and this calculator adds it up exactly: running watts, starting watts, and the size class to buy.</p>
+      </div>
+      <div class="dial" aria-live="polite">
+        <div class="lbl">You need a generator rated at least</div>
+        <div class="big mono"><span id="needStart">0</span> W</div>
+        <div class="lbl">starting (peak) watts</div>
+        <div class="loadbar"><i id="loadFill" style="width:0%"></i></div>
+        <div class="row"><span class="lbl">Running watts</span><span class="val mono" id="needRun">0 W</span></div>
+        <div class="row"><span class="lbl">Biggest motor start</span><span class="val mono" id="needSurge">—</span></div>
+        <div class="row"><span class="lbl">Size class</span><span class="val" id="needClass">pick something below</span></div>
+        <p class="note" id="needNote">Totals use the top of each published wattage range, so the estimate errs on the safe side.</p>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="alert"><div class="wrap"><b>Carbon monoxide kills.</b> Never run a portable generator indoors or in a garage, even with doors and windows open. Run it outside only, at least 20 feet from the home, exhaust facing away. (U.S. Consumer Product Safety Commission)</div></div>
+
+<main class="wrap">
+  <div class="presets">
+    <span class="lbl">Start from a preset:</span>
+    <button class="preset" data-preset="essentials">Essentials</button>
+    <button class="preset" data-preset="winter">Winter storm</button>
+    <button class="preset" data-preset="summer">Summer heat</button>
+    <button class="preset" data-preset="clear">Clear all</button>
+  </div>
+
+  <div class="card" id="calcCard"></div>
+
+  <div class="card" style="margin-top:16px">
+    <div class="custom">
+      <label>Your own item — running watts<input type="number" id="customRun" min="0" step="10" placeholder="e.g. 900"></label>
+      <label>Its starting watts (0 if none)<input type="number" id="customStart" min="0" step="10" placeholder="e.g. 1800"></label>
+    </div>
+    <p style="color:var(--muted);font-size:14.5px;margin:10px 0 4px">Read these off the appliance nameplate: watts = volts × amps when only amps are printed. Your nameplate always beats any chart, including this one.</p>
+  </div>
+
+  <section class="prose">
+    <h2>How the sizing works</h2>
+    <p><b>Running watts</b> are what an appliance draws steadily once it is on. <b>Starting watts</b> are the extra push a motor or compressor needs for a second or two when it kicks in — a fridge, a pump, a washing machine. Things without motors (a microwave, a space heater, a TV, LED bulbs) need no extra watts to start.</p>
+    <p>The method is the one generator makers publish: add the running watts of everything you want on at the same time, then add the single highest starting wattage among them. Only the biggest start counts, because motors seldom all start in the same instant. That total is the starting (peak) rating your generator must clear, and its running rating must clear the running total. Running a generator on propane gives about 10% less wattage than gasoline, so divide your need by 0.9 if you plan to burn propane.</p>
+    <p>This is an estimate for plug-in appliances. Central air, electric water heaters, dryers, ranges, furnace fans and well pumps are wired in and need a transfer switch and an electrician; they are not sized here. For medical devices, follow the device maker and its supplier.</p>
+
+    <h2>Appliance wattage chart</h2>
+    <p>Typical running and starting watts, as published in Champion Power Equipment's generator wattage chart. The calculator uses the top of each range. Real appliances vary with size, age and brand — a 20-year-old fridge can pull double.</p>
+    <table>
+      <tr><th>Appliance</th><th>Running watts</th><th>Starting watts</th></tr>
+      <tr><td>Refrigerator</td><td>150–400 W</td><td>800–1,200 W</td></tr>
+      <tr><td>Freezer</td><td>100–500 W</td><td>500–1,000 W</td></tr>
+      <tr><td>Mini fridge</td><td>50–100 W</td><td>400–600 W</td></tr>
+      <tr><td>Window AC (5,000 BTU)</td><td>450–600 W</td><td>900–1,200 W</td></tr>
+      <tr><td>Window AC (10,000 BTU)</td><td>900–1,200 W</td><td>1,800–2,400 W</td></tr>
+      <tr><td>Sump pump (1/3 HP)</td><td>500–800 W</td><td>1,000–1,600 W</td></tr>
+      <tr><td>Sump pump (1/2 HP)</td><td>800–1,050 W</td><td>1,300–2,150 W</td></tr>
+      <tr><td>Washing machine</td><td>500–1,000 W</td><td>1,000–2,300 W</td></tr>
+      <tr><td>Microwave</td><td>600–1,200 W</td><td>none extra</td></tr>
+      <tr><td>Space heater</td><td>750–1,500 W</td><td>none extra</td></tr>
+      <tr><td>Window fan / box fan</td><td>50–200 W</td><td>none extra</td></tr>
+      <tr><td>TV (32–55 inch)</td><td>80–400 W</td><td>none extra</td></tr>
+      <tr><td>LED light bulb</td><td>8–15 W</td><td>none extra</td></tr>
+      <tr><td>Phone or laptop charger</td><td>20–100 W</td><td>none extra</td></tr>
+      <tr><td>Internet modem and router</td><td>10–20 W</td><td>none extra</td></tr>
+    </table>
+
+    <h2>Generator size classes</h2>
+    <table>
+      <tr><th>Starting watts needed</th><th>Size class</th><th>Typically runs</th></tr>
+      <tr><td>Up to 2,500 W</td><td>Small portable / inverter</td><td>Fridge, lights, router, phone charging</td></tr>
+      <tr><td>2,500–5,000 W</td><td>Mid-size portable</td><td>Add a sump pump, TV, microwave (one at a time)</td></tr>
+      <tr><td>5,000–8,000 W</td><td>Large portable</td><td>Add window AC, washing machine, space heater</td></tr>
+      <tr><td>8,000–12,500 W</td><td>Very large portable</td><td>Most of a house, short of central air and electric heat</td></tr>
+      <tr><td>Over 12,500 W</td><td>Standby territory</td><td>Talk to an electrician about a whole-home unit</td></tr>
+    </table>
+    <p>Champion puts most homes in the 5,000–12,500 W range when they want to run a lot at once. If your total lands just over a class boundary, dropping one big load (the space heater is usually the culprit) often brings you back a class and saves real money.</p>
+
+    <div class="faq">
+      <h2>Questions</h2>
+      <h3>What size generator to run a refrigerator?</h3>
+      <p>A fridge runs at 150–400 W and needs 800–1,200 W to start. On its own, at the top of both ranges, that is 400 running watts and 1,600 starting watts — any small inverter generator covers it, with room for lights and a router.</p>
+      <h3>What can a 2,000 W generator run?</h3>
+      <p>At the top of the published ranges: a fridge, a modem and router, and six LED bulbs need about 510 running and 1,710 starting watts, which fits. Add a 1/2 HP sump pump and you are at roughly 1,450 running and 3,600 starting — too much for a 2,000 W unit.</p>
+      <h3>Does propane change the size I need?</h3>
+      <p>Yes. Generators produce about 10% less wattage on propane than on gasoline. Divide the watts you need by 0.9 to get the gasoline rating to shop for, or check the model's propane rating directly.</p>
+      <h3>Can I run a generator in the garage?</h3>
+      <p>No. The U.S. Consumer Product Safety Commission says never to use a portable generator inside a home or garage, even with the doors and windows open. Outside only, at least 20 feet from the home, exhaust facing away.</p>
+      <h3>Why is my total higher than other calculators?</h3>
+      <p>Because this one uses the top of each published range instead of a midpoint. Motors that fail to start are the usual reason a generator trips during an outage; sizing to the top of the range is the safe side of the estimate. If you know your nameplate numbers, use the custom item fields instead.</p>
+    </div>
+
+    <h2>Sources</h2>
+    <ul>
+      <li>Champion Power Equipment, generator wattage chart and sizing guide (running/starting ranges, sizing method, propane derating): <a href="https://www.championpowerequipment.com" rel="noopener">championpowerequipment.com</a></li>
+      <li>U.S. Consumer Product Safety Commission, carbon monoxide guidance for portable generators: <a href="https://www.cpsc.gov" rel="noopener">cpsc.gov</a></li>
+      <li>U.S. Department of Energy, Energy Saver guidance on estimating appliance wattage from nameplates: <a href="https://www.energy.gov" rel="noopener">energy.gov</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="wordmark" style="font-size:20px">Generator<span>Size</span> Calculator</div>
+    <p>Free estimate for plug-in appliances. Not wiring or transfer-switch advice; connecting a generator to home wiring is an electrician's job.</p>
+    <p class="sister">More free tools:
+      <a href="https://gravel-calculator-ebon.vercel.app/">Gravel Calculator</a> ·
+      <a href="https://concrete-calculator-eta.vercel.app/">Concrete Calculator</a> ·
+      <a href="https://etsy-fee-calculator-two.vercel.app/">Etsy Fee Calculator</a> ·
+      <a href="https://whatnot-fee-calculator-one.vercel.app/">Whatnot Fee Calculator</a> ·
+      <a href="https://stripe-fee-calculator.vercel.app/">Stripe Fee Calculator</a> ·
+      <a href="https://youtube-monetization-checker-jet.vercel.app/">YouTube Monetization Checker</a> ·
+      <a href="https://llms-txt-generator-bice.vercel.app/">llms.txt Generator</a>
+    </p>
+    <p><a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></p>
+  </div>
+</footer>
+
+<script>
+// Running/starting ranges: Champion Power Equipment published wattage chart.
+// Calculator uses the top of each range.
+var GROUPS = [
+  ["Cold storage", [
+    ["Refrigerator", 150, 400, 800, 1200],
+    ["Freezer", 100, 500, 500, 1000],
+    ["Mini fridge", 50, 100, 400, 600]
+  ]],
+  ["Water", [
+    ["Sump pump (1/3 HP)", 500, 800, 1000, 1600],
+    ["Sump pump (1/2 HP)", 800, 1050, 1300, 2150],
+    ["Washing machine", 500, 1000, 1000, 2300]
+  ]],
+  ["Heating & cooling", [
+    ["Space heater", 750, 1500, 0, 0],
+    ["Window AC (5,000 BTU)", 450, 600, 900, 1200],
+    ["Window AC (10,000 BTU)", 900, 1200, 1800, 2400],
+    ["Window fan / box fan", 50, 200, 0, 0]
+  ]],
+  ["Kitchen", [
+    ["Microwave", 600, 1200, 0, 0]
+  ]],
+  ["Lights, screens & charging", [
+    ["LED light bulb", 8, 15, 0, 0],
+    ["TV (32–55 inch)", 80, 400, 0, 0],
+    ["Phone or laptop charger", 20, 100, 0, 0],
+    ["Internet modem and router", 10, 20, 0, 0]
+  ]]
+];
+var PRESETS = {
+  essentials: {"Refrigerator":1,"LED light bulb":6,"Internet modem and router":1,"Phone or laptop charger":2},
+  winter: {"Refrigerator":1,"Freezer":1,"Sump pump (1/2 HP)":1,"Space heater":1,"LED light bulb":6,"Internet modem and router":1,"Phone or laptop charger":2,"TV (32–55 inch)":1},
+  summer: {"Refrigerator":1,"Freezer":1,"Window AC (10,000 BTU)":1,"Window fan / box fan":2,"LED light bulb":6,"Internet modem and router":1,"Phone or laptop charger":2,"TV (32–55 inch)":1}
+};
+var qty = {};
+var card = document.getElementById('calcCard');
+GROUPS.forEach(function(g){
+  var div = document.createElement('div'); div.className = 'group';
+  div.innerHTML = '<h3>' + g[0] + '</h3>';
+  g[1].forEach(function(it){
+    qty[it[0]] = 0;
+    var row = document.createElement('div'); row.className = 'item';
+    var watts = it[1] + '–' + it[2] + ' W running' + (it[4] ? ' · ' + it[3].toLocaleString() + '–' + it[4].toLocaleString() + ' W to start' : ' · no extra to start');
+    row.innerHTML = '<span class="name">' + it[0] + '</span><span class="watts mono">' + watts + '</span>' +
+      '<span class="stepper"><button type="button" aria-label="one less ' + it[0] + '" data-d="-1">−</button>' +
+      '<span class="qty mono" data-q="' + it[0] + '">0</span>' +
+      '<button type="button" aria-label="one more ' + it[0] + '" data-d="1">+</button></span>';
+    row.querySelectorAll('button').forEach(function(b){
+      b.addEventListener('click', function(){
+        qty[it[0]] = Math.max(0, Math.min(20, qty[it[0]] + parseInt(b.dataset.d, 10)));
+        row.querySelector('[data-q]').textContent = qty[it[0]];
+        clearPresetMarks();
+        update();
+      });
+    });
+    div.appendChild(row);
+  });
+  card.appendChild(div);
+});
+function clearPresetMarks(){
+  document.querySelectorAll('.preset').forEach(function(p){ p.classList.remove('on'); });
+}
+function applyPreset(name){
+  Object.keys(qty).forEach(function(k){ qty[k] = 0; });
+  var p = PRESETS[name] || {};
+  Object.keys(p).forEach(function(k){ qty[k] = p[k]; });
+  document.querySelectorAll('[data-q]').forEach(function(el){ el.textContent = qty[el.dataset.q]; });
+  clearPresetMarks();
+  var btn = document.querySelector('[data-preset="' + name + '"]');
+  if (btn) btn.classList.add('on');
+  update();
+}
+document.querySelectorAll('.preset').forEach(function(b){
+  b.addEventListener('click', function(){ applyPreset(b.dataset.preset); });
+});
+document.getElementById('customRun').addEventListener('input', update);
+document.getElementById('customStart').addEventListener('input', update);
+
+var calcTimer = null;
+function update(){
+  var run = 0, surge = 0, surgeName = '';
+  GROUPS.forEach(function(g){
+    g[1].forEach(function(it){
+      var q = qty[it[0]];
+      if (q > 0){
+        run += it[2] * q;
+        if (it[4] > surge){ surge = it[4]; surgeName = it[0]; }
+      }
+    });
+  });
+  var cr = parseFloat(document.getElementById('customRun').value) || 0;
+  var cs = parseFloat(document.getElementById('customStart').value) || 0;
+  run += cr;
+  if (cs > surge){ surge = cs; surgeName = 'your custom item'; }
+  var start = run + surge;
+  document.getElementById('needRun').textContent = run.toLocaleString() + ' W';
+  document.getElementById('needStart').textContent = start.toLocaleString();
+  document.getElementById('needSurge').textContent = surge ? surge.toLocaleString() + ' W (' + surgeName + ')' : '—';
+  var cls, cap;
+  if (start === 0){ cls = 'pick something below'; cap = 0; }
+  else if (start <= 2500){ cls = 'Small portable / inverter'; cap = 2500; }
+  else if (start <= 5000){ cls = 'Mid-size portable'; cap = 5000; }
+  else if (start <= 8000){ cls = 'Large portable'; cap = 8000; }
+  else if (start <= 12500){ cls = 'Very large portable'; cap = 12500; }
+  else { cls = 'Standby territory — call an electrician'; cap = start; }
+  document.getElementById('needClass').textContent = cls;
+  document.getElementById('loadFill').style.width = cap ? Math.min(100, Math.round(start / cap * 100)) + '%' : '0%';
+  document.getElementById('needNote').textContent = start === 0
+    ? 'Totals use the top of each published wattage range, so the estimate errs on the safe side.'
+    : 'Shop for at least ' + run.toLocaleString() + ' running watts and ' + start.toLocaleString() + ' starting watts. On propane, divide by 0.9: about ' + Math.ceil(start / 0.9).toLocaleString() + ' W gasoline rating.';
+  if (start > 0 && typeof gtag === 'function'){
+    clearTimeout(calcTimer);
+    calcTimer = setTimeout(function(){
+      gtag('event', 'calculate', {running_watts: run, starting_watts: start, size_class: cls});
+    }, 800);
+  }
+}
+document.querySelectorAll('a[href^="http"]').forEach(function(a){
+  a.addEventListener('click', function(){
+    if (typeof gtag === 'function') gtag('event', 'outbound_click', {link_url: a.href});
+  });
+});
+applyPreset('winter');
+</script>
+</body>
+</html>
