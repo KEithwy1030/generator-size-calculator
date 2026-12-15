@@ -1,0 +1,14 @@
+# Generator Size Calculator
+
+> Free generator size calculator: pick home appliances to get running watts, starting watts and the recommended generator size class. Wattage ranges from Champion Power Equipment's published chart; totals use the top of each range.
+
+## Tools
+
+- [Generator Size Calculator](https://generator-size-calculator.vercel.app/): Add appliances (fridge, sump pump, window AC, space heater, lights) and get running watts, starting watts and size class. Presets for essentials, winter storm and summer heat.
+
+## Notes
+
+- Method: running watts = sum of everything on at once; starting watts = running total + single highest motor starting wattage (Champion/Generac published method).
+- Typical ranges: refrigerator 150-400 W running, 800-1,200 W starting; 1/2 HP sump pump 800-1,050 W running, 1,300-2,150 W starting; space heater 750-1,500 W, no extra to start.
+- Propane produces about 10% less wattage than gasoline.
+- Estimate for plug-in appliances only; wired-in loads need a transfer switch and an electrician.
