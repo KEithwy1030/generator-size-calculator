@@ -16,4 +16,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://generator-size-calculator-one.vercel.app/sitemap.xml
+Sitemap: https://generator-size-calculator-sigma.vercel.app/sitemap.xml

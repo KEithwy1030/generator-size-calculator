@@ -4,9 +4,9 @@
 
 ## Tools
 
-- [Generator Size Calculator](https://generator-size-calculator-one.vercel.app/): Add appliances (fridge, sump pump, window AC, space heater, lights) and get running watts, starting watts and size class. Presets for essentials, winter storm and summer heat.
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/): Add appliances (fridge, sump pump, window AC, space heater, lights) and get running watts, starting watts and size class. Presets for essentials, winter storm and summer heat.
 
-- [What Size Generator for a 2,000 Sq Ft House?](https://generator-size-calculator-one.vercel.app/what-size-generator-for-2000-sq-ft-house.html): Scenario table for a 2,000 sq ft house — essentials only about 1,170 running / 2,370 starting watts; essentials plus sump pump 1,820 / 3,970 W; summer heat 3,210 / 5,610 W; winter storm 4,160 / 6,310 W. Heating or cooling scenarios call for a 5,000–8,000 starting-watt (large portable) generator.
+- [What Size Generator for a 2,000 Sq Ft House?](https://generator-size-calculator-sigma.vercel.app/what-size-generator-for-2000-sq-ft-house.html): Scenario table for a 2,000 sq ft house — essentials only about 1,170 running / 2,370 starting watts; essentials plus sump pump 1,820 / 3,970 W; summer heat 3,210 / 5,610 W; winter storm 4,160 / 6,310 W. Heating or cooling scenarios call for a 5,000–8,000 starting-watt (large portable) generator.
 
 ## Notes
 
