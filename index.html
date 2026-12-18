@@ -15,10 +15,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta name="google-site-verification" content="_TzJS8R0X5cdqI3E9GhXv39p3ehD7FemOH0FxWCYoy4">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Generator Size Calculator","url":"https://generator-size-calculator-sigma.vercel.app/","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate running watts, starting watts and the generator size class for your home appliances."}
 </script>
-<!-- GA4: replace G-EQQ09ELVX7 with the real measurement ID when the stream is created -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQQ09ELVX7"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -27,182 +27,204 @@ gtag('js', new Date());
 gtag('config', 'G-EQQ09ELVX7');
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--night:#101a2c;--panel:#1b2942;--amber:#f5a623;--amber-d:#d98a0b;--paper:#fdf6e9;--ink:#1c2433;--muted:#5b6577;--line:#e6dcc4;--alert:#c0392b}
+:root{--sage:#e9eee1;--sage2:#dde6d2;--forest:#173d2a;--forest2:#0f2c1e;--lemon:#d7e94a;--ink:#1d2a20;--muted:#55645a;--tile:#f7f9f1;--line:#c3d0b6;--alert:#9c2b1d}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
-h1,h2,h3,.wordmark{font-family:"Fraunces",Georgia,serif}
-a{color:#9a6206}
+body{margin:0;background:var(--sage);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+h1,h2,h3,.plate-num,.wordmark{font-family:"Zilla Slab",Georgia,serif}
+a{color:#14532d}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-header.top{background:radial-gradient(900px 420px at 78% -60px,rgba(245,166,35,.34),transparent 60%),var(--night);color:#f3ead6}
-.brand{display:flex;align-items:center;gap:12px;padding:22px 0 0}
-.wordmark{font-size:25px;font-weight:700;letter-spacing:-.4px;color:#fdf6e9}
-.wordmark span{color:var(--amber)}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding:34px 0 46px;align-items:center}
-.hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.08;margin:0 0 14px}
-.hero p{font-size:18px;color:#d8cfb8;margin:0;max-width:560px}
-.hero p b{color:#fff}
-.dial{background:var(--panel);border:1px solid #2c3d5e;border-radius:18px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.dial .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9fb0cc}
-.dial .big{font-size:44px;font-weight:700;color:var(--amber);line-height:1.05}
-.dial .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed #2c3d5e}
-.dial .row:last-of-type{border-bottom:0}
-.dial .val{font-size:20px;font-weight:600;color:#fdf6e9}
-.loadbar{height:12px;background:#0b1220;border-radius:99px;overflow:hidden;margin:14px 0 6px}
-.loadbar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber-d),var(--amber));border-radius:99px;transition:width .35s}
-.dial .note{font-size:13px;color:#9fb0cc}
+/* garage nameplate header */
+header{background:var(--forest);color:#eef3e4;border-bottom:6px solid var(--lemon)}
+.plate{display:flex;align-items:center;gap:14px;padding:16px 0;position:relative}
+.rivet{width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4f7e8,#8fa382 70%);flex:none}
+.wordmark{font-size:23px;font-weight:700;letter-spacing:.01em}
+.wordmark span{color:var(--lemon)}
+.plate nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:600}
+.plate nav a{color:#dbe6cb;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;padding:34px 0 30px;align-items:start}
+.kicker{display:inline-block;background:var(--forest);color:var(--lemon);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:3px}
+h1{font-size:clamp(34px,4.8vw,54px);line-height:1.05;margin:14px 0 12px;color:var(--forest2)}
+.lede{font-size:18px;margin:0 0 18px;max-width:34em}
+.lede b{color:var(--forest)}
+.presets{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.presets .lbl{font-weight:700;font-size:14px;color:var(--forest)}
+.preset{border:2px solid var(--forest);background:transparent;color:var(--forest);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit}
+.preset.on{background:var(--forest);color:var(--lemon)}
+.preset.clear{border-color:transparent;text-decoration:underline;color:var(--muted);padding:8px 6px}
+.preset:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #7a9a2e;outline-offset:2px}
+.hint{font-size:14px;color:var(--muted);margin:12px 0 0}
+/* result nameplate */
+.result{background:var(--forest2);color:#eef3e4;border:3px solid var(--forest);border-radius:14px;padding:20px 22px;box-shadow:0 14px 34px rgba(15,44,30,.28);position:relative}
+.result:before,.result:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4f7e8,#8fa382 70%);top:12px}
+.result:before{left:12px}.result:after{right:12px}
+.result .lbl{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#b9cba6;text-align:center}
+.plate-num{font-size:clamp(46px,6vw,64px);font-weight:700;line-height:1;color:var(--lemon);text-align:center}
+.plate-num small{font-size:.42em;color:#eef3e4}
+.result .cls{text-align:center;font-family:"Zilla Slab",serif;font-size:21px;font-weight:600;margin:4px 0 2px}
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:14px 0 4px;font-size:15px}
+.rows div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #37573f;padding:6px 0}
+.rows b{color:#fff;font-variant-numeric:tabular-nums}
+#wave{width:100%;height:86px;display:block;margin-top:8px}
+.wave-lbl{display:flex;justify-content:space-between;font-size:12px;color:#b9cba6;margin-top:2px}
+.ladder{display:flex;gap:4px;align-items:flex-end;margin:16px 0 4px}
+.ladder div{flex:1;background:#2a4d36;border-radius:4px 4px 0 0;position:relative;min-height:14px}
+.ladder div.on{background:var(--lemon)}
+.ladder-lbl{display:flex;gap:4px;font-size:11px;color:#b9cba6;text-align:center}
+.ladder-lbl span{flex:1}
+.result .note{font-size:13.5px;color:#c9d8ba;margin:12px 0 0}
+.share{margin-top:14px;width:100%;background:var(--lemon);color:var(--forest2);border:0;border-radius:8px;padding:12px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
 .alert{background:var(--alert);color:#fff}
-.alert .wrap{padding:12px 20px;font-size:15px}
-.alert b{letter-spacing:.02em}
-main{padding:36px 0 10px}
-.presets{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;align-items:center}
-.presets .lbl{font-weight:600;margin-right:2px}
-.preset{border:2px solid var(--ink);background:#fff;border-radius:99px;padding:8px 16px;font-size:15px;cursor:pointer;font-weight:600}
-.preset:hover,.preset.on{background:var(--amber);border-color:var(--amber-d)}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px 22px 18px;box-shadow:0 8px 24px rgba(28,36,51,.06)}
-.group h3{margin:22px 0 6px;font-size:19px}
-.item{display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid #f0e7d2}
+.alert .wrap{padding:9px 20px;font-size:14px}
+main{padding:30px 0 8px}
+h2{font-size:29px;color:var(--forest2);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:46em}
+/* room tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;align-items:start}
+.tile{background:var(--tile);border:1px solid var(--line);border-radius:12px;padding:16px 18px;background-image:linear-gradient(var(--sage2) 1px,transparent 1px),linear-gradient(90deg,var(--sage2) 1px,transparent 1px);background-size:26px 26px;background-position:-1px -1px}
+.tile h3{margin:0 0 6px;font-size:19px;color:var(--forest);background:var(--tile);display:inline-block;padding-right:8px}
+.item{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);background:rgba(247,249,241,.88)}
 .item:last-child{border-bottom:0}
-.item .name{flex:1;font-weight:600}
-.item .watts{color:var(--muted);font-size:14px;white-space:nowrap}
-.stepper{display:flex;align-items:center;gap:8px}
-.stepper button{width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);font-size:18px;cursor:pointer;line-height:1}
-.stepper button:hover{background:var(--amber)}
-.stepper .qty{min-width:26px;text-align:center;font-weight:700;font-size:17px}
-.custom{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:16px}
-.custom label{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px}
-.custom input{width:150px;padding:9px 10px;border:1.5px solid var(--line);border-radius:10px;font-size:16px}
-section.prose{max-width:820px}
-section.prose h2{font-size:30px;margin:44px 0 10px}
-section.prose p,section.prose li{font-size:17px;color:#333d4f}
-table{border-collapse:collapse;width:100%;margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-th,td{padding:10px 14px;text-align:left;border-bottom:1px solid #f0e7d2;font-size:15.5px}
-th{background:var(--night);color:#fdf6e9;font-family:"Fraunces",Georgia,serif}
-tr:last-child td{border-bottom:0}
-.faq h3{font-size:20px;margin:26px 0 6px}
-footer{background:var(--night);color:#c9d2e4;margin-top:56px}
-footer .wrap{padding:30px 20px 40px}
-footer a{color:var(--amber)}
-.sister{margin:14px 0;line-height:2}
-@media(max-width:820px){.hero{grid-template-columns:1fr}.item .watts{display:none}}
+.item .name{font-weight:600;flex:1.25;min-width:104px}
+.item .watts{font-size:12px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums;max-width:118px}
+.stepper{display:flex;align-items:center;gap:2px;flex:none}
+.stepper button{width:34px;height:34px;border-radius:8px;border:2px solid var(--forest);background:#fff;color:var(--forest);font-size:18px;font-weight:700;cursor:pointer;line-height:1}
+.stepper .qty{width:30px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.item.has .name{color:var(--forest)}
+.item.has{background:#eef3da}
+.custom{margin-top:16px;background:var(--tile);border:1px dashed #93a97f;border-radius:12px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:14px;align-items:end}
+.custom label{font-size:13px;font-weight:700;color:var(--forest);display:block;margin-bottom:5px}
+.custom input{width:150px;padding:10px;border:2px solid var(--line);border-radius:8px;font-size:16px;font-family:inherit}
+.custom p{margin:0;font-size:14px;color:var(--muted);flex:1;min-width:220px}
+section.block{margin:38px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.cols p{margin:0 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--tile);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+th{background:var(--forest);color:#eef3e4;text-align:left;padding:10px 14px;font-family:"Zilla Slab",serif}
+td{padding:8px 14px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+td:last-child,th:last-child{text-align:right}
+details{background:var(--tile);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:0 0 10px}
+summary{font-weight:700;cursor:pointer;color:var(--forest)}
+details p{margin:10px 0 2px}
+.sources{font-size:14px;color:var(--muted)}
+footer{background:var(--forest);color:#c9d8ba;margin-top:44px;padding:26px 0 30px;font-size:14px}
+footer a{color:#eef3e4}
+footer .tools{line-height:2}
+.stickybar{display:none;position:fixed;left:0;right:0;bottom:0;background:var(--forest2);color:#eef3e4;align-items:center;gap:14px;padding:10px 18px calc(10px + env(safe-area-inset-bottom));z-index:50;border-top:3px solid var(--lemon)}
+.stickybar .n{font-family:"Zilla Slab",serif;font-size:26px;font-weight:700;color:var(--lemon);line-height:1}
+.stickybar .c{font-size:13px;color:#c9d8ba}
+.stickybar button{margin-left:auto;background:var(--lemon);color:var(--forest2);border:0;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer;font-family:inherit}
+@media(max-width:820px){
+ body{padding-bottom:64px}
+ .stickybar{display:flex}
+ .lede{font-size:16.5px}
+ .hero{padding-top:18px}
+ .hero{grid-template-columns:1fr;gap:20px;padding:24px 0 24px}
+ .cols{grid-template-columns:1fr}
+ .plate nav{display:none}
+ .item .watts{display:none}
+ h1{font-size:36px}
+}
 </style>
-<meta name="google-site-verification" content="_TzJS8R0X5cdqI3E9GhXv39p3ehD7FemOH0FxWCYoy4" />
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <div class="brand">
-      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#f5a623"/><path d="M36 6 L16 38 h13 L26 58 L48 26 H34 Z" fill="#101a2c"/></svg>
-      <div class="wordmark">Generator<span>Size</span> Calculator</div>
-    </div>
-    <div class="hero">
-      <div>
-        <h1>What size generator do I need?</h1>
-        <p>Most homes keeping the fridge, lights, router and a sump pump running through an outage need a generator rated about <b>3,500–5,000 starting watts</b>. Pick what you want to run below and this calculator adds it up exactly: running watts, starting watts, and the size class to buy.</p>
-      </div>
-      <div class="dial" aria-live="polite">
-        <div class="lbl">You need a generator rated at least</div>
-        <div class="big mono"><span id="needStart">0</span> W</div>
-        <div class="lbl">starting (peak) watts</div>
-        <div class="loadbar"><i id="loadFill" style="width:0%"></i></div>
-        <div class="row"><span class="lbl">Running watts</span><span class="val mono" id="needRun">0 W</span></div>
-        <div class="row"><span class="lbl">Biggest motor start</span><span class="val mono" id="needSurge">—</span></div>
-        <div class="row"><span class="lbl">Size class</span><span class="val" id="needClass">pick something below</span></div>
-        <p class="note" id="needNote">Totals use the top of each published wattage range, so the estimate errs on the safe side.</p>
-      </div>
-    </div>
+<header>
+  <div class="wrap plate">
+    <span class="rivet"></span>
+    <div class="wordmark">Generator Size <span>Calculator</span></div>
+    <nav><a href="#rooms">Appliances</a><a href="#how">How it works</a><a href="#faq">Questions</a></nav>
   </div>
 </header>
-<div class="alert"><div class="wrap"><b>Carbon monoxide kills.</b> Never run a portable generator indoors or in a garage, even with doors and windows open. Run it outside only, at least 20 feet from the home, exhaust facing away. (U.S. Consumer Product Safety Commission)</div></div>
+
+<div class="wrap hero">
+  <div>
+    <span class="kicker">Free · No sign-up</span>
+    <h1>What size generator do I need?</h1>
+    <p class="lede">Most homes keeping the fridge, lights, router and a sump pump running need about <b>3,500–5,000 starting watts</b>. Tap what you want to run — the total updates instantly.</p>
+    <div class="presets">
+      <span class="lbl">Start from a preset:</span>
+      <button type="button" class="preset" data-preset="essentials">Essentials</button>
+      <button type="button" class="preset on" data-preset="winter">Winter storm</button>
+      <button type="button" class="preset" data-preset="summer">Summer heat</button>
+      <button type="button" class="preset clear" data-preset="clear">Clear all</button>
+    </div>
+    <p class="hint" id="presetSummary"></p><p class="hint">Adjust any appliance below. Totals use the top of each published range — the safe side.</p>
+  </div>
+
+  <div class="result" aria-live="polite">
+    <div class="lbl">You need a generator rated at least</div>
+    <div class="plate-num"><span id="needStart">0</span> <small>starting W</small></div>
+    <div class="cls" id="needClass">—</div>
+    <svg id="wave" viewBox="0 0 400 86" preserveAspectRatio="none" role="img" aria-label="Starting surge waveform: steady running load with one motor-start peak">
+      <line x1="0" y1="78" x2="400" y2="78" stroke="#37573f" stroke-width="1"/>
+      <path id="waveFill" fill="rgba(215,233,74,.16)" d=""/>
+      <path id="waveLine" fill="none" stroke="#d7e94a" stroke-width="2.5" d=""/>
+      <circle id="waveDot" r="4" fill="#d7e94a" cx="260" cy="10"/>
+    </svg>
+    <div class="wave-lbl"><span id="waveRun">running load</span><span id="wavePeak">motor-start peak</span></div>
+    <div class="rows">
+      <div><span>Running watts</span><b id="needRun">0 W</b></div>
+      <div><span>Biggest motor start</span><b id="needSurge">—</b></div>
+    </div>
+    <div class="ladder" id="ladder" aria-hidden="true">
+      <div style="height:16px"></div><div style="height:26px"></div><div style="height:36px"></div><div style="height:46px"></div><div style="height:56px"></div>
+    </div>
+    <div class="ladder-lbl"><span>≤2.5k</span><span>2.5–5k</span><span>5–8k</span><span>8–12.5k</span><span>standby</span></div>
+    <p class="note" id="needNote"></p>
+    <button type="button" class="share" id="shareBtn">Copy link to this result</button>
+  </div>
+</div>
+
+<div class="alert"><div class="wrap"><b>Carbon monoxide kills.</b> Never run a portable generator indoors or in a garage, even with doors open. Outside only, at least 20 feet from the home, exhaust facing away. (U.S. Consumer Product Safety Commission)</div></div>
 
 <main class="wrap">
-  <div class="presets">
-    <span class="lbl">Start from a preset:</span>
-    <button class="preset" data-preset="essentials">Essentials</button>
-    <button class="preset" data-preset="winter">Winter storm</button>
-    <button class="preset" data-preset="summer">Summer heat</button>
-    <button class="preset" data-preset="clear">Clear all</button>
+  <h2 id="rooms">Pick by room</h2>
+  <p class="sub">Counts are what runs at the same time. Ranges are Champion Power Equipment's published chart.</p>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="custom">
+    <div><label for="customRun">Your own item — running watts</label><input id="customRun" type="number" min="0" inputmode="numeric" placeholder="e.g. 900"></div>
+    <div><label for="customStart">Its starting watts (0 if none)</label><input id="customStart" type="number" min="0" inputmode="numeric" placeholder="e.g. 1800"></div>
+    <p>Nameplate watts = volts × amps. Your nameplate beats any chart.</p>
   </div>
 
-  <div class="card" id="calcCard"></div>
-
-  <div class="card" style="margin-top:16px">
-    <div class="custom">
-      <label>Your own item — running watts<input type="number" id="customRun" min="0" step="10" placeholder="e.g. 900"></label>
-      <label>Its starting watts (0 if none)<input type="number" id="customStart" min="0" step="10" placeholder="e.g. 1800"></label>
+  <section class="block">
+    <h2 id="how">How the sizing works</h2>
+    <div class="cols">
+      <p><b>Running watts</b> are the steady draw once an appliance is on. <b>Starting watts</b> are the extra push a motor needs for a second when it kicks in. No motor, no extra: microwaves, heaters, TVs and LEDs start at running watts.</p>
+      <p>Add the running watts of everything on at once, then add the single highest starting wattage — motors seldom start together. That is the makers' published method. On propane you get about 10% less, so divide by 0.9.</p>
     </div>
-    <p style="color:var(--muted);font-size:14.5px;margin:10px 0 4px">Read these off the appliance nameplate: watts = volts × amps when only amps are printed. Your nameplate always beats any chart, including this one.</p>
-  </div>
-
-  <section class="prose">
-    <h2>How the sizing works</h2>
-    <p><b>Running watts</b> are what an appliance draws steadily once it is on. <b>Starting watts</b> are the extra push a motor or compressor needs for a second or two when it kicks in — a fridge, a pump, a washing machine. Things without motors (a microwave, a space heater, a TV, LED bulbs) need no extra watts to start.</p>
-    <p>The method is the one generator makers publish: add the running watts of everything you want on at the same time, then add the single highest starting wattage among them. Only the biggest start counts, because motors seldom all start in the same instant. That total is the starting (peak) rating your generator must clear, and its running rating must clear the running total. Running a generator on propane gives about 10% less wattage than gasoline, so divide your need by 0.9 if you plan to burn propane.</p>
-    <p>This is an estimate for plug-in appliances. Central air, electric water heaters, dryers, ranges, furnace fans and well pumps are wired in and need a transfer switch and an electrician; they are not sized here. For medical devices, follow the device maker and its supplier.</p>
-
-    <h2>Appliance wattage chart</h2>
-    <p>Typical running and starting watts, as published in Champion Power Equipment's generator wattage chart. The calculator uses the top of each range. Real appliances vary with size, age and brand — a 20-year-old fridge can pull double.</p>
-    <table>
-      <tr><th>Appliance</th><th>Running watts</th><th>Starting watts</th></tr>
-      <tr><td>Refrigerator</td><td>150–400 W</td><td>800–1,200 W</td></tr>
-      <tr><td>Freezer</td><td>100–500 W</td><td>500–1,000 W</td></tr>
-      <tr><td>Mini fridge</td><td>50–100 W</td><td>400–600 W</td></tr>
-      <tr><td>Window AC (5,000 BTU)</td><td>450–600 W</td><td>900–1,200 W</td></tr>
-      <tr><td>Window AC (10,000 BTU)</td><td>900–1,200 W</td><td>1,800–2,400 W</td></tr>
-      <tr><td>Sump pump (1/3 HP)</td><td>500–800 W</td><td>1,000–1,600 W</td></tr>
-      <tr><td>Sump pump (1/2 HP)</td><td>800–1,050 W</td><td>1,300–2,150 W</td></tr>
-      <tr><td>Washing machine</td><td>500–1,000 W</td><td>1,000–2,300 W</td></tr>
-      <tr><td>Microwave</td><td>600–1,200 W</td><td>none extra</td></tr>
-      <tr><td>Space heater</td><td>750–1,500 W</td><td>none extra</td></tr>
-      <tr><td>Window fan / box fan</td><td>50–200 W</td><td>none extra</td></tr>
-      <tr><td>TV (32–55 inch)</td><td>80–400 W</td><td>none extra</td></tr>
-      <tr><td>LED light bulb</td><td>8–15 W</td><td>none extra</td></tr>
-      <tr><td>Phone or laptop charger</td><td>20–100 W</td><td>none extra</td></tr>
-      <tr><td>Internet modem and router</td><td>10–20 W</td><td>none extra</td></tr>
-    </table>
-
-    <h2>Generator size classes</h2>
-    <table>
-      <tr><th>Starting watts needed</th><th>Size class</th><th>Typically runs</th></tr>
-      <tr><td>Up to 2,500 W</td><td>Small portable / inverter</td><td>Fridge, lights, router, phone charging</td></tr>
-      <tr><td>2,500–5,000 W</td><td>Mid-size portable</td><td>Add a sump pump, TV, microwave (one at a time)</td></tr>
-      <tr><td>5,000–8,000 W</td><td>Large portable</td><td>Add window AC, washing machine, space heater</td></tr>
-      <tr><td>8,000–12,500 W</td><td>Very large portable</td><td>Most of a house, short of central air and electric heat</td></tr>
-      <tr><td>Over 12,500 W</td><td>Standby territory</td><td>Talk to an electrician about a whole-home unit</td></tr>
-    </table>
-    <p>Champion puts most homes in the 5,000–12,500 W range when they want to run a lot at once. If your total lands just over a class boundary, dropping one big load (the space heater is usually the culprit) often brings you back a class and saves real money.</p>
-    <p>Sizing for a specific house? See <a href="/what-size-generator-for-2000-sq-ft-house.html">what size generator for a 2,000 sq ft house</a> — essentials, sump pump, summer heat and winter storm scenarios, with running and starting watts for each.</p>
-
-    <div class="faq">
-      <h2>Questions</h2>
-      <h3>What size generator to run a refrigerator?</h3>
-      <p>A fridge runs at 150–400 W and needs 800–1,200 W to start. On its own, at the top of both ranges, that is 400 running watts and 1,600 starting watts — any small inverter generator covers it, with room for lights and a router.</p>
-      <h3>What can a 2,000 W generator run?</h3>
-      <p>At the top of the published ranges: a fridge, a modem and router, and six LED bulbs need about 510 running and 1,710 starting watts, which fits. Add a 1/2 HP sump pump and you are at roughly 1,450 running and 3,600 starting — too much for a 2,000 W unit.</p>
-      <h3>Does propane change the size I need?</h3>
-      <p>Yes. Generators produce about 10% less wattage on propane than on gasoline. Divide the watts you need by 0.9 to get the gasoline rating to shop for, or check the model's propane rating directly.</p>
-      <h3>Can I run a generator in the garage?</h3>
-      <p>No. The U.S. Consumer Product Safety Commission says never to use a portable generator inside a home or garage, even with the doors and windows open. Outside only, at least 20 feet from the home, exhaust facing away.</p>
-      <h3>Why is my total higher than other calculators?</h3>
-      <p>Because this one uses the top of each published range instead of a midpoint. Motors that fail to start are the usual reason a generator trips during an outage; sizing to the top of the range is the safe side of the estimate. If you know your nameplate numbers, use the custom item fields instead.</p>
-    </div>
-
-    <h2>Sources</h2>
-    <ul>
-      <li>Champion Power Equipment, generator wattage chart and sizing guide (running/starting ranges, sizing method, propane derating): <a href="https://www.championpowerequipment.com" rel="noopener">championpowerequipment.com</a></li>
-      <li>U.S. Consumer Product Safety Commission, carbon monoxide guidance for portable generators: <a href="https://www.cpsc.gov" rel="noopener">cpsc.gov</a></li>
-      <li>U.S. Department of Energy, Energy Saver guidance on estimating appliance wattage from nameplates: <a href="https://www.energy.gov" rel="noopener">energy.gov</a></li>
-    </ul>
+    <p class="sub" style="margin-top:12px">Plug-in appliances only: central air, dryers and well pumps need a transfer switch and an electrician. See <a href="/what-size-generator-for-2000-sq-ft-house.html">sizing for a 2,000 sq ft house</a>.</p>
   </section>
+
+
+  <section class="block">
+    <h2>Size classes</h2>
+    <div class="cols">
+      <p><b>≤2,500 W</b> small portable/inverter — fridge, lights, router.<br>
+      <b>2,500–5,000 W</b> mid-size — add sump pump, TV, microwave.<br>
+      <b>5,000–8,000 W</b> large — add window AC, washer, heater.</p>
+      <p><b>8,000–12,500 W</b> very large — most of a house, short of central air.<br>
+      <b>Over 12,500 W</b> standby territory — call an electrician. Just over a boundary? Dropping the space heater often drops you a class.</p>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <h2>Questions</h2>
+    <details><summary>What size generator to run a refrigerator?</summary><p>A fridge runs at 150–400 W and needs 800–1,200 W to start: at the top of both ranges, 400 running and 1,600 starting watts. Any small inverter generator covers it, with room for lights and a router.</p></details>
+    <details><summary>What can a 2,000 W generator run?</summary><p>A fridge, modem/router and six LED bulbs: about 510 running and 1,710 starting watts — fits. Add a 1/2 HP sump pump and you are near 3,600 starting: too much.</p></details>
+        <details><summary>Why is my total higher than other calculators?</summary><p>It uses the top of each published range, not a midpoint. Motors failing to start are the usual reason a generator trips mid-outage.</p></details>
+  </section>
+
+  <p class="sources"><b>Sources:</b> <a href="https://www.championpowerequipment.com" rel="noopener">Champion Power Equipment</a> wattage chart &amp; sizing guide · <a href="https://www.cpsc.gov" rel="noopener">CPSC</a> carbon-monoxide guidance · <a href="https://www.energy.gov" rel="noopener">U.S. Department of Energy</a> nameplate guidance.</p>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="wordmark" style="font-size:20px">Generator<span>Size</span> Calculator</div>
-    <p>Free estimate for plug-in appliances. Not wiring or transfer-switch advice; connecting a generator to home wiring is an electrician's job.</p>
-    <p class="sister">More free tools:
+    <p><b style="color:#fff">Generator Size Calculator</b> — free estimate for plug-in appliances, not wiring advice.</p>
+    <p class="tools">More free tools:
       <a href="https://gravel-calculator-six.vercel.app/">Gravel Calculator</a> ·
       <a href="https://concrete-calculator-henna.vercel.app/">Concrete Calculator</a> ·
       <a href="https://etsy-fee-calculator-six.vercel.app/">Etsy Fee Calculator</a> ·
@@ -213,11 +235,17 @@ footer a{color:var(--amber)}
       <a href="https://ebay-fee-calculator-xi.vercel.app/">eBay Fee Calculator</a> ·
       <a href="https://hyrox-training-plan-sepia.vercel.app/">HYROX Training Plan</a> ·
       <a href="https://soccer-coaching-license-two.vercel.app/">Soccer Coaching License</a> ·
-      <a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR Cost Calculator</a> &middot; <a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop Fee Calculator</a>
+      <a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR Cost Calculator</a> ·
+      <a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop Fee Calculator</a>
     </p>
-    <p><a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></p>
+    <p><a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a> · <a href="https://auditlab.site/" rel="noopener">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p>
   </div>
-<p><a href="https://auditlab.site/">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p></footer>
+</footer>
+
+<div class="stickybar">
+  <div><div class="n" id="barStart">0 W</div><div class="c" id="barClass">starting watts needed</div></div>
+  <button type="button" id="barShare">Share result</button>
+</div>
 
 <script>
 // Running/starting ranges: Champion Power Equipment published wattage chart.
@@ -252,41 +280,42 @@ var GROUPS = [
 var PRESETS = {
   essentials: {"Refrigerator":1,"LED light bulb":6,"Internet modem and router":1,"Phone or laptop charger":2},
   winter: {"Refrigerator":1,"Freezer":1,"Sump pump (1/2 HP)":1,"Space heater":1,"LED light bulb":6,"Internet modem and router":1,"Phone or laptop charger":2,"TV (32–55 inch)":1},
-  summer: {"Refrigerator":1,"Freezer":1,"Window AC (10,000 BTU)":1,"Window fan / box fan":2,"LED light bulb":6,"Internet modem and router":1,"Phone or laptop charger":2,"TV (32–55 inch)":1}
+  summer: {"Refrigerator":1,"Freezer":1,"Window AC (10,000 BTU)":1,"Window fan / box fan":2,"LED light bulb":6,"Internet modem and router":1,"Phone or laptop charger":2,"TV (32–55 inch)":1},
+  clear: {}
 };
-var qty = {};
-var card = document.getElementById('calcCard');
+var qty = {}, itemEls = {};
+var tiles = document.getElementById('tiles');
 GROUPS.forEach(function(g){
-  var div = document.createElement('div'); div.className = 'group';
+  var div = document.createElement('div'); div.className = 'tile';
   div.innerHTML = '<h3>' + g[0] + '</h3>';
   g[1].forEach(function(it){
     qty[it[0]] = 0;
     var row = document.createElement('div'); row.className = 'item';
-    var watts = it[1] + '–' + it[2] + ' W running' + (it[4] ? ' · ' + it[3].toLocaleString() + '–' + it[4].toLocaleString() + ' W to start' : ' · no extra to start');
-    row.innerHTML = '<span class="name">' + it[0] + '</span><span class="watts mono">' + watts + '</span>' +
+    var watts = it[1] + '–' + it[2] + ' W run' + (it[4] ? ' · ' + it[3].toLocaleString() + '–' + it[4].toLocaleString() + ' W start' : ' · no extra to start');
+    row.innerHTML = '<span class="name">' + it[0] + '</span><span class="watts">' + watts + '</span>' +
       '<span class="stepper"><button type="button" aria-label="one less ' + it[0] + '" data-d="-1">−</button>' +
-      '<span class="qty mono" data-q="' + it[0] + '">0</span>' +
+      '<span class="qty">0</span>' +
       '<button type="button" aria-label="one more ' + it[0] + '" data-d="1">+</button></span>';
+    itemEls[it[0]] = row;
     row.querySelectorAll('button').forEach(function(b){
       b.addEventListener('click', function(){
         qty[it[0]] = Math.max(0, Math.min(20, qty[it[0]] + parseInt(b.dataset.d, 10)));
-        row.querySelector('[data-q]').textContent = qty[it[0]];
-        clearPresetMarks();
-        update();
+        clearPresetMarks(); document.getElementById('presetSummary').textContent='Custom selection — totals update as you tap.'; update();
       });
     });
     div.appendChild(row);
   });
-  card.appendChild(div);
+  tiles.appendChild(div);
 });
 function clearPresetMarks(){
   document.querySelectorAll('.preset').forEach(function(p){ p.classList.remove('on'); });
 }
+var PRESET_DESC={essentials:'Essentials includes: fridge, 6 LED bulbs, router, 2 chargers.',winter:'Winter storm includes: fridge, freezer, 1/2 HP sump pump, space heater, TV, lights, router, chargers.',summer:'Summer heat includes: fridge, freezer, 10,000 BTU window AC, 2 fans, TV, lights, router, chargers.',clear:'Nothing selected — tap + on any appliance to start.'};
 function applyPreset(name){
+  document.getElementById('presetSummary').textContent=PRESET_DESC[name]||'';
   Object.keys(qty).forEach(function(k){ qty[k] = 0; });
   var p = PRESETS[name] || {};
   Object.keys(p).forEach(function(k){ qty[k] = p[k]; });
-  document.querySelectorAll('[data-q]').forEach(function(el){ el.textContent = qty[el.dataset.q]; });
   clearPresetMarks();
   var btn = document.querySelector('[data-preset="' + name + '"]');
   if (btn) btn.classList.add('on');
@@ -298,12 +327,35 @@ document.querySelectorAll('.preset').forEach(function(b){
 document.getElementById('customRun').addEventListener('input', update);
 document.getElementById('customStart').addEventListener('input', update);
 
+function shareURL(){
+  var parts = [];
+  GROUPS.forEach(function(g){ g[1].forEach(function(it){ parts.push(qty[it[0]]); }); });
+  var cr = document.getElementById('customRun').value, cs = document.getElementById('customStart').value;
+  var q = '?q=' + parts.join('.');
+  if (cr) q += '&cr=' + encodeURIComponent(cr);
+  if (cs) q += '&cs=' + encodeURIComponent(cs);
+  return location.origin + location.pathname + q;
+}
+function copyShare(btn){
+  var url = shareURL();
+  history.replaceState(null, '', url);
+  function done(){ var t = btn.textContent; btn.textContent = 'Link copied ✓'; setTimeout(function(){ btn.textContent = t; }, 2000); }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function(){ prompt('Copy your result link:', url); });
+  else prompt('Copy your result link:', url);
+  if (typeof gtag === 'function') gtag('event', 'share', {tool: 'generator_size'});
+}
+document.getElementById('shareBtn').addEventListener('click', function(){ copyShare(this); });
+document.getElementById('barShare').addEventListener('click', function(){ copyShare(this); });
+
 var calcTimer = null;
 function update(){
   var run = 0, surge = 0, surgeName = '';
   GROUPS.forEach(function(g){
     g[1].forEach(function(it){
       var q = qty[it[0]];
+      var row = itemEls[it[0]];
+      row.querySelector('.qty').textContent = q;
+      row.classList.toggle('has', q > 0);
       if (q > 0){
         run += it[2] * q;
         if (it[4] > surge){ surge = it[4]; surgeName = it[0]; }
@@ -317,16 +369,30 @@ function update(){
   var start = run + surge;
   document.getElementById('needRun').textContent = run.toLocaleString() + ' W';
   document.getElementById('needStart').textContent = start.toLocaleString();
-  document.getElementById('needSurge').textContent = surge ? surge.toLocaleString() + ' W (' + surgeName + ')' : '—';
-  var cls, cap;
-  if (start === 0){ cls = 'pick something below'; cap = 0; }
-  else if (start <= 2500){ cls = 'Small portable / inverter'; cap = 2500; }
-  else if (start <= 5000){ cls = 'Mid-size portable'; cap = 5000; }
-  else if (start <= 8000){ cls = 'Large portable'; cap = 8000; }
-  else if (start <= 12500){ cls = 'Very large portable'; cap = 12500; }
-  else { cls = 'Standby territory — call an electrician'; cap = start; }
+  document.getElementById('needSurge').textContent = surge ? surge.toLocaleString() + ' W' : '—';
+  var cls, idx;
+  if (start === 0){ cls = 'Pick something below'; idx = -1; }
+  else if (start <= 2500){ cls = 'Small portable / inverter'; idx = 0; }
+  else if (start <= 5000){ cls = 'Mid-size portable'; idx = 1; }
+  else if (start <= 8000){ cls = 'Large portable'; idx = 2; }
+  else if (start <= 12500){ cls = 'Very large portable'; idx = 3; }
+  else { cls = 'Standby territory — call an electrician'; idx = 4; }
   document.getElementById('needClass').textContent = cls;
-  document.getElementById('loadFill').style.width = cap ? Math.min(100, Math.round(start / cap * 100)) + '%' : '0%';
+  document.getElementById('barStart').textContent = start.toLocaleString() + ' W';
+  document.getElementById('barClass').textContent = start ? cls + ' · starting watts' : 'starting watts needed';
+  var steps = document.querySelectorAll('#ladder div');
+  steps.forEach(function(s, i){ s.classList.toggle('on', i === idx); });
+  // waveform: flat running line, one spike to starting peak
+  var max = Math.max(start, 1000);
+  var yRun = 78 - (run / max) * 66, yPeak = 78 - (start / max) * 66;
+  var d = 'M0,' + yRun.toFixed(1) + ' L210,' + yRun.toFixed(1) + ' L252,' + yPeak.toFixed(1) + ' L286,' + yRun.toFixed(1) + ' L400,' + yRun.toFixed(1);
+  document.getElementById('waveLine').setAttribute('d', d);
+  document.getElementById('waveFill').setAttribute('d', d + ' L400,78 L0,78 Z');
+  var dot = document.getElementById('waveDot');
+  dot.setAttribute('cx', 252); dot.setAttribute('cy', yPeak.toFixed(1));
+  dot.style.display = surge ? '' : 'none';
+  document.getElementById('waveRun').textContent = 'running ' + run.toLocaleString() + ' W';
+  document.getElementById('wavePeak').textContent = surge ? 'peak when the ' + surgeName.toLowerCase() + ' starts' : 'no motor-start peak';
   document.getElementById('needNote').textContent = start === 0
     ? 'Totals use the top of each published wattage range, so the estimate errs on the safe side.'
     : 'Shop for at least ' + run.toLocaleString() + ' running watts and ' + start.toLocaleString() + ' starting watts. On propane, divide by 0.9: about ' + Math.ceil(start / 0.9).toLocaleString() + ' W gasoline rating.';
@@ -342,7 +408,19 @@ document.querySelectorAll('a[href^="http"]').forEach(function(a){
     if (typeof gtag === 'function') gtag('event', 'outbound_click', {link_url: a.href});
   });
 });
-applyPreset('winter');
+// restore shared result, else default preset
+(function(){
+  var p = new URLSearchParams(location.search);
+  if (p.get('q')){
+    var parts = p.get('q').split('.'), i = 0;
+    GROUPS.forEach(function(g){ g[1].forEach(function(it){ qty[it[0]] = Math.max(0, Math.min(20, parseInt(parts[i++], 10) || 0)); }); });
+    if (p.get('cr')) document.getElementById('customRun').value = p.get('cr');
+    if (p.get('cs')) document.getElementById('customStart').value = p.get('cs');
+    clearPresetMarks(); update();
+  } else {
+    applyPreset('winter');
+  }
+})();
 </script>
 </body>
 </html>
